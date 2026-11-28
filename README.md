@@ -139,7 +139,10 @@ The suite covers the released/embargoed counts on the sample dataset, absence of
 embargoed scenario names and values from every summary, `allow_embargoed=True`
 opt-in behaviour, schema/unit/non-numeric failure modes built in `tmp_path`, and
 the MCP tools themselves — including that they stay redacted when called
-directly.
+directly. `tests/test_server_stdio.py` goes further: it spawns
+`python -m src.server` as a subprocess, performs the MCP handshake, lists the
+tools and calls both over stdio, then asserts no embargoed name or value appears
+in the wire payload.
 
 Lint and type checks (both are configured in `pyproject.toml`):
 
