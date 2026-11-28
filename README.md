@@ -78,6 +78,20 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 ```
 
+## Command-line usage
+
+The same validation is available without an MCP client, emitting JSON:
+
+```bash
+iamc-validate data/sample_scenarios.csv
+iamc-validate data/sample_scenarios.csv --variable "Emissions|CO2"
+```
+
+Embargoed rows are redacted by default. `--allow-embargoed` is a privileged
+local-auditing flag and is deliberately **not** exposed as an MCP tool. Exit
+status is `0` on success and `1` on a validation or file error, with the reason
+on stderr.
+
 ## MCP client configuration
 
 Run the server over stdio:
