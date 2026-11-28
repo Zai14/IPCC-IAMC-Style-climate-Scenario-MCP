@@ -7,7 +7,12 @@ Public API::
 
 from __future__ import annotations
 
-from src.validator import KNOWN_VARIABLE_UNITS, REQUIRED_COLUMNS, load_and_validate, summarize_variable
+from src.validator import (
+    KNOWN_VARIABLE_UNITS,
+    REQUIRED_COLUMNS,
+    load_and_validate,
+    summarize_variable,
+)
 
 __all__ = [
     "KNOWN_VARIABLE_UNITS",

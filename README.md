@@ -141,7 +141,15 @@ opt-in behaviour, schema/unit/non-numeric failure modes built in `tmp_path`, and
 the MCP tools themselves — including that they stay redacted when called
 directly.
 
-CI runs the same command on Python 3.11 for every push and pull request.
+Lint and type checks (both are configured in `pyproject.toml`):
+
+```bash
+ruff check .
+mypy
+```
+
+CI runs these plus the test suite on Python 3.11 for every push and pull
+request.
 
 ## License
 
