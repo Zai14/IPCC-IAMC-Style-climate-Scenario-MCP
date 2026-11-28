@@ -1,0 +1,5 @@
+model,scenario,region,variable,unit,embargoed,2020,2030,2050
+MESSAGEix-GLOBIOM 1.1,SSP2-Baseline,World,Emissions|CO2,Mt CO2/yr,false,36500,41200,48900
+MESSAGEix-GLOBIOM 1.1,SSP2-1.5C-Draft,World,Emissions|CO2,Mt CO2/yr,true,36500,21000,2500
+REMIND-MAgPIE 3.0,SSP1-1.9,World,Primary Energy|Solar,EJ/yr,false,3.2,28.5,115.0
+GCAM 6.0,SSP3-7.0-Unpublished,Europe,Emissions|CO2,Mt CO2/yr,true,3400,3600,4100
